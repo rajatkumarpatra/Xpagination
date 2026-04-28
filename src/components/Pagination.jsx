@@ -2,25 +2,17 @@ import React from 'react';
 
 const Pagination = ({ currentPage, totalPages, onPrevious, onNext }) => {
   return (
-    <table className="pagination-table">
-      <tbody>
-        <tr>
-          <td className="pagination-table__cell">
-            <button type="button" className="pagination-table__btn" onClick={onPrevious}>
-              Previous
-            </button>
-          </td>
-          <td className="pagination-table__cell pagination-table__cell--info">
-            Page {currentPage} of {totalPages}
-          </td>
-          <td className="pagination-table__cell">
-            <button type="button" className="pagination-table__btn" onClick={onNext}>
-              Next
-            </button>
-          </td>
-        </tr>
-      </tbody>
-    </table>
+    <div className="pagination-bar">
+      <button type="button" className="pagination-bar__btn" onClick={onPrevious}>
+        Previous
+      </button>
+      <span className="pagination-bar__info">
+        Page {currentPage} of {totalPages}
+      </span>
+      <button type="button" className="pagination-bar__btn" onClick={onNext}>
+        Next
+      </button>
+    </div>
   );
 };
 
